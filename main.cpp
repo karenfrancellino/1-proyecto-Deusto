@@ -1,8 +1,8 @@
 #include <iostream>
-using namespace std;
 
-int main(){
-    cout << "Hola mundo!";
-    cin.get();
+int main() {
+    std::cout << "Hello World!" << std::endl;
+
+    std::cin.get(); // Mantém o console aberto (útil em Windows)
     return 0;
 }
