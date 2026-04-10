@@ -22,10 +22,10 @@ Este é um projeto simples em C++ criado para praticar a estrutura básica da li
 
 ```cpp
 #include <iostream>
-using namespace std;
 
 int main() {
-    cout << "Hello World!" << endl;
-    cin.get();
+    std::cout << "Hello World!" << std::endl;
+
+    std::cin.get(); // Mantém o console aberto (útil em Windows)
     return 0;
 }
