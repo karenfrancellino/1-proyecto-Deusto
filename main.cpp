@@ -3,6 +3,6 @@
 int main() {
     std::cout << "Hello World!" << std::endl;
 
-    std::cin.get(); // Mantém o console aberto (útil em Windows)
+    std::cin.get(); // Mantiene el console aberto 
     return 0;
 }
