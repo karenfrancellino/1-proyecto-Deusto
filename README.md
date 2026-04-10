@@ -26,6 +26,6 @@ Este é um projeto simples em C++ criado para praticar a estrutura básica da li
 int main() {
     std::cout << "Hello World!" << std::endl;
 
-    std::cin.get(); // Mantém o console aberto (útil em Windows)
+    std::cin.get();
     return 0;
 }
